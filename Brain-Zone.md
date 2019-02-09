@@ -8,3 +8,6 @@ daag is supposed to support different concepts of audio atmospheres. Such as
 ###### Community Driven
 
 ###### Local / Stand Alone
+
+###### Portability
+runs on as minimal Hardware as possible (Raspberry Pi?). Mobile support? -> Android / iOS?
