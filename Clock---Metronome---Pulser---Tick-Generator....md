@@ -1,6 +1,6 @@
 How to generate ticks in Java to support a kind of metronome?
 
-keywords: timer, interval, duration, precision timing, real-time**
+**keywords: timer, interval, duration, precision timing, real-time**
 
 > Timing in modern OSes is never precise, unless you use a language/framework that was explicitly designed for this. You   can however work with a reasonable uncertainty in most operation systems. But "reasonable" depends on the problem you are trying to solve.
 >
