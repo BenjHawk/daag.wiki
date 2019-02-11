@@ -14,7 +14,7 @@ Defines a sound.
 Defines a sound-altering mechanism.
 
 ##### Parameter
-Represents aspects that define audio atmosepher - sounds, timing, etc...
+Represents aspects that define audio atmosphere - sounds, timing, etc...
 
 ![daag_cd](https://github.com/BenjHawk/daag/blob/master/uml/daag_cd.png)
 
