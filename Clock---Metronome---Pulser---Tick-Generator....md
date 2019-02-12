@@ -11,6 +11,10 @@ How to generate ticks in Java to support a kind of metronome?
 
 [ScheduledExecutorService - OracelDocumentation](https://docs.oracle.com/javase/7/docs/api/java/util/concurrent/ScheduledExecutorService.html)
 
+[ScheduledExecutorService - Rheinwerk Computing](http://openbook.rheinwerk-verlag.de/javainsel9/javainsel_14_004.htm#mj2f866e14a50f07accd817e14e068e022)
+
+[ScheduledExecutorService - Tutorial Jenkov](http://tutorials.jenkov.com/java-util-concurrent/scheduledexecutorservice.html)
+
 [Duration Object - OracelDocumentationTutorial](https://docs.oracle.com/javase/tutorial/datetime/iso/period.html)
 
 [Duration Object - OracelDocumentation](https://docs.oracle.com/javase/8/docs/api/java/time/Duration.html)
